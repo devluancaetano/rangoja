@@ -4,8 +4,9 @@ Projeto da disciplina 55PPR — Padrões de Projeto (UDESC CEAVI), Prof. Ivens D
 
 ## Integrantes
 - Luan Caetano
-- (colega 2)
-- (colega 3)
+- Muhammad Adeel Bhatti
+- Guilherme Wolff
+- Lucas Jacinto
 
 ## Como executar
 Requer Java 17+. Abrir a pasta no IntelliJ ou VS Code e rodar `br.udesc.ceavi.ppr.projeto.Main`.
