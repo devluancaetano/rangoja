@@ -1,6 +1,7 @@
 package br.udesc.ceavi.ppr.projeto.dominio;
 
 import java.math.BigDecimal;
+import java.math.RoundingMode;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -28,6 +29,11 @@ public abstract class Pedido {
     }
 
     public BigDecimal calcularTotal() { return calcularSubtotal().add(calcularTaxas()); }
+
+    /** Taxa de serviço da plataforma: percentual (ex.: 0.05 = 5%) sobre o subtotal, com 2 casas decimais. */
+    protected BigDecimal calcularTaxaServico(BigDecimal percentual) {
+        return calcularSubtotal().multiply(percentual).setScale(2, RoundingMode.HALF_UP);
+    }
 
     /** Cada canal define suas taxas (atendimento, entrega, serviço). */
     public abstract BigDecimal calcularTaxas();
